@@ -1,0 +1,21 @@
+
+##< --- build stuff ---
+**/build/
+
+##< --- CMake stuff ---
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+##< --- MinGW / Executables ---
+*.exe
+*.o
+*.a
+*.lib
+
+##< --- VS Code stuff ---
+.vscode/cmake-kits.json
+.vscode/ipch/
