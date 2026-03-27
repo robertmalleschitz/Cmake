@@ -115,6 +115,8 @@ TEST_F(TestDrvUart, return_ok_if_actual_and_expected_values_are_not_equal)
 
 int main(int argc, char** argv)
 {
+    testing::GTEST_FLAG(color) = "yes";
+    
     ::testing::InitGoogleTest(&argc, argv);
     return RUN_ALL_TESTS();
 }

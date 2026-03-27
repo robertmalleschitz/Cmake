@@ -17,5 +17,6 @@ compile_commands.json
 *.lib
 
 ##< --- VS Code stuff ---
+.vscode/
 .vscode/cmake-kits.json
 .vscode/ipch/

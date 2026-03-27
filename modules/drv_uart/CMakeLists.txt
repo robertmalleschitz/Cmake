@@ -24,10 +24,6 @@ set(HEADER_DIR "${CMAKE_CURRENT_SOURCE_DIR}/inc")
 
 ##< Create library =============================================================
 add_library(${MODULE_NAME} STATIC ${SOURCE_DIR}/${MODULE_NAME}.c)
-# set_target_properties(${MODULE_NAME}
-#     PROPERTIES
-#         ARCHIVE_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/modules/${MODULE_NAME}"
-# )
 
 ##< Set include directories ====================================================
 target_include_directories(${MODULE_NAME} 
